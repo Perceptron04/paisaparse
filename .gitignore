@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+data/adapted/
+*.safetensors
+.ipynb_checkpoints/
+# concatenations of train.jsonl and train_adapted.jsonl
+data/final/train_full.jsonl
+data/final/train_plus2k.jsonl

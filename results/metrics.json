@@ -1,0 +1,1532 @@
+{
+  "test": {
+    "base2b_fewshot": {
+      "rows": 600,
+      "full_row_accuracy": 0.2367,
+      "full_row_ci95": [
+        0.2017,
+        0.2733
+      ],
+      "mean_field_accuracy": 0.8065,
+      "field_accuracy": {
+        "type": 0.5683,
+        "direction": 0.795,
+        "amount": 0.7967,
+        "currency": 0.8217,
+        "merchant": 0.7517,
+        "account_last4": 0.8583,
+        "balance": 0.94,
+        "date": 0.9833,
+        "upi_ref": 0.9233,
+        "scam_flag": 0.7517,
+        "scam_reason": 0.6817
+      },
+      "field_accuracy_when_present": {
+        "type": 0.5683,
+        "direction": 0.5727,
+        "amount": 0.6554,
+        "currency": 0.7367,
+        "merchant": 0.673,
+        "account_last4": 0.692,
+        "balance": 0.976,
+        "date": 0.9644,
+        "upi_ref": 0.8293,
+        "scam_flag": 0.7517,
+        "scam_reason": 0.3478
+      },
+      "null_field_hallucination_rate": 0.084,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.1183,
+      "full_row_by_language": {
+        "en": 0.2133,
+        "hi": 0.2933,
+        "hi-Latn": 0.2267,
+        "ta": 0.2133
+      },
+      "full_row_by_type": {
+        "other": 0.0256,
+        "otp": 0.2368,
+        "promotion": 0.5692,
+        "scam": 0.3168,
+        "transaction": 0.1667
+      },
+      "scam_precision": 0.5326,
+      "scam_recall": 0.6087
+    },
+    "base_fewshot": {
+      "rows": 600,
+      "full_row_accuracy": 0.1683,
+      "full_row_ci95": [
+        0.1383,
+        0.1967
+      ],
+      "mean_field_accuracy": 0.7926,
+      "field_accuracy": {
+        "type": 0.7,
+        "direction": 0.7633,
+        "amount": 0.7617,
+        "currency": 0.7867,
+        "merchant": 0.56,
+        "account_last4": 0.9133,
+        "balance": 0.8933,
+        "date": 0.9533,
+        "upi_ref": 0.8917,
+        "scam_flag": 0.775,
+        "scam_reason": 0.72
+      },
+      "field_accuracy_when_present": {
+        "type": 0.7,
+        "direction": 0.6432,
+        "amount": 0.8885,
+        "currency": 0.9248,
+        "merchant": 0.5665,
+        "account_last4": 0.8442,
+        "balance": 0.912,
+        "date": 0.9004,
+        "upi_ref": 0.8171,
+        "scam_flag": 0.775,
+        "scam_reason": 0.3665
+      },
+      "null_field_hallucination_rate": 0.1783,
+      "invalid_json_rate": 0.0017,
+      "schema_violation_rate": 0.0517,
+      "full_row_by_language": {
+        "en": 0.2533,
+        "hi": 0.14,
+        "hi-Latn": 0.1467,
+        "ta": 0.1333
+      },
+      "full_row_by_type": {
+        "other": 0.0,
+        "otp": 0.1842,
+        "promotion": 0.1385,
+        "scam": 0.3168,
+        "transaction": 0.1318
+      },
+      "scam_precision": 0.586,
+      "scam_recall": 0.5714
+    },
+    "base4b_fewshot": {
+      "rows": 600,
+      "full_row_accuracy": 0.58,
+      "full_row_ci95": [
+        0.54,
+        0.6183
+      ],
+      "mean_field_accuracy": 0.9132,
+      "field_accuracy": {
+        "type": 0.8333,
+        "direction": 0.9117,
+        "amount": 0.8933,
+        "currency": 0.925,
+        "merchant": 0.8567,
+        "account_last4": 0.9533,
+        "balance": 0.9733,
+        "date": 0.9833,
+        "upi_ref": 0.97,
+        "scam_flag": 0.875,
+        "scam_reason": 0.87
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8333,
+        "direction": 0.7885,
+        "amount": 0.9223,
+        "currency": 0.9812,
+        "merchant": 0.9011,
+        "account_last4": 0.8986,
+        "balance": 0.992,
+        "date": 0.9644,
+        "upi_ref": 0.7927,
+        "scam_flag": 0.875,
+        "scam_reason": 0.9627
+      },
+      "null_field_hallucination_rate": 0.0691,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0217,
+      "full_row_by_language": {
+        "en": 0.5933,
+        "hi": 0.5667,
+        "hi-Latn": 0.5867,
+        "ta": 0.5733
+      },
+      "full_row_by_type": {
+        "other": 0.0256,
+        "otp": 0.6316,
+        "promotion": 0.6154,
+        "scam": 0.8696,
+        "transaction": 0.5504
+      },
+      "scam_precision": 0.687,
+      "scam_recall": 0.9814
+    },
+    "finetuned": {
+      "rows": 600,
+      "full_row_accuracy": 0.68,
+      "full_row_ci95": [
+        0.6433,
+        0.7183
+      ],
+      "mean_field_accuracy": 0.9314,
+      "field_accuracy": {
+        "type": 0.8083,
+        "direction": 0.8783,
+        "amount": 0.9533,
+        "currency": 0.9617,
+        "merchant": 0.9483,
+        "account_last4": 0.995,
+        "balance": 0.9883,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.8683,
+        "scam_reason": 0.8433
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8083,
+        "direction": 0.7621,
+        "amount": 0.9561,
+        "currency": 0.9655,
+        "merchant": 0.9316,
+        "account_last4": 0.9891,
+        "balance": 0.952,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.8683,
+        "scam_reason": 0.7453
+      },
+      "null_field_hallucination_rate": 0.0335,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.03,
+      "full_row_by_language": {
+        "en": 0.7933,
+        "hi": 0.68,
+        "hi-Latn": 0.5467,
+        "ta": 0.7
+      },
+      "full_row_by_type": {
+        "other": 0.2564,
+        "otp": 0.2895,
+        "promotion": 0.9385,
+        "scam": 0.7453,
+        "transaction": 0.7597
+      },
+      "scam_precision": 0.7181,
+      "scam_recall": 0.8385
+    },
+    "ft08_plus2k": {
+      "rows": 600,
+      "full_row_accuracy": 0.82,
+      "full_row_ci95": [
+        0.7883,
+        0.8483
+      ],
+      "mean_field_accuracy": 0.9608,
+      "field_accuracy": {
+        "type": 0.89,
+        "direction": 0.9517,
+        "amount": 0.975,
+        "currency": 0.9767,
+        "merchant": 0.9683,
+        "account_last4": 0.9967,
+        "balance": 0.9967,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.915,
+        "scam_reason": 0.8983
+      },
+      "field_accuracy_when_present": {
+        "type": 0.89,
+        "direction": 0.8811,
+        "amount": 0.9493,
+        "currency": 0.9561,
+        "merchant": 0.9278,
+        "account_last4": 0.9928,
+        "balance": 0.992,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.915,
+        "scam_reason": 0.9317
+      },
+      "null_field_hallucination_rate": 0.0157,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.8467,
+        "hi": 0.9,
+        "hi-Latn": 0.7467,
+        "ta": 0.7867
+      },
+      "full_row_by_type": {
+        "other": 0.359,
+        "otp": 0.6316,
+        "promotion": 1.0,
+        "scam": 0.9317,
+        "transaction": 0.8721
+      },
+      "scam_precision": 0.7619,
+      "scam_recall": 0.9938
+    },
+    "ft08_full": {
+      "rows": 600,
+      "full_row_accuracy": 0.8183,
+      "full_row_ci95": [
+        0.7883,
+        0.8483
+      ],
+      "mean_field_accuracy": 0.973,
+      "field_accuracy": {
+        "type": 0.895,
+        "direction": 0.9383,
+        "amount": 0.9933,
+        "currency": 0.995,
+        "merchant": 0.975,
+        "account_last4": 0.9967,
+        "balance": 0.9983,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.96,
+        "scam_reason": 0.9517
+      },
+      "field_accuracy_when_present": {
+        "type": 0.895,
+        "direction": 0.8678,
+        "amount": 0.9899,
+        "currency": 0.9906,
+        "merchant": 0.943,
+        "account_last4": 0.9928,
+        "balance": 0.992,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.96,
+        "scam_reason": 0.9689
+      },
+      "null_field_hallucination_rate": 0.0095,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.04,
+      "full_row_by_language": {
+        "en": 0.86,
+        "hi": 0.9067,
+        "hi-Latn": 0.6933,
+        "ta": 0.8133
+      },
+      "full_row_by_type": {
+        "other": 0.2949,
+        "otp": 0.7368,
+        "promotion": 1.0,
+        "scam": 0.9689,
+        "transaction": 0.8488
+      },
+      "scam_precision": 0.8703,
+      "scam_recall": 1.0
+    },
+    "ft2b_templates": {
+      "rows": 600,
+      "full_row_accuracy": 0.7267,
+      "full_row_ci95": [
+        0.69,
+        0.7633
+      ],
+      "mean_field_accuracy": 0.9388,
+      "field_accuracy": {
+        "type": 0.82,
+        "direction": 0.93,
+        "amount": 0.9683,
+        "currency": 0.97,
+        "merchant": 0.96,
+        "account_last4": 0.9917,
+        "balance": 1.0,
+        "date": 0.9783,
+        "upi_ref": 0.9633,
+        "scam_flag": 0.8767,
+        "scam_reason": 0.8683
+      },
+      "field_accuracy_when_present": {
+        "type": 0.82,
+        "direction": 0.9119,
+        "amount": 0.9358,
+        "currency": 0.9436,
+        "merchant": 0.9087,
+        "account_last4": 0.9819,
+        "balance": 1.0,
+        "date": 0.9573,
+        "upi_ref": 0.7317,
+        "scam_flag": 0.8767,
+        "scam_reason": 0.9503
+      },
+      "null_field_hallucination_rate": 0.0279,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0267,
+      "full_row_by_language": {
+        "en": 0.78,
+        "hi": 0.7867,
+        "hi-Latn": 0.6933,
+        "ta": 0.6467
+      },
+      "full_row_by_type": {
+        "other": 0.2564,
+        "otp": 0.0263,
+        "promotion": 0.9538,
+        "scam": 0.9503,
+        "transaction": 0.7752
+      },
+      "scam_precision": 0.69,
+      "scam_recall": 0.9814
+    },
+    "ft2b_plus2k": {
+      "rows": 600,
+      "full_row_accuracy": 0.7583,
+      "full_row_ci95": [
+        0.7233,
+        0.7933
+      ],
+      "mean_field_accuracy": 0.9412,
+      "field_accuracy": {
+        "type": 0.8317,
+        "direction": 0.93,
+        "amount": 0.97,
+        "currency": 0.9683,
+        "merchant": 0.9567,
+        "account_last4": 0.99,
+        "balance": 1.0,
+        "date": 0.9717,
+        "upi_ref": 0.9867,
+        "scam_flag": 0.8783,
+        "scam_reason": 0.87
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8317,
+        "direction": 0.9075,
+        "amount": 0.9392,
+        "currency": 0.9404,
+        "merchant": 0.9011,
+        "account_last4": 0.9783,
+        "balance": 1.0,
+        "date": 0.9431,
+        "upi_ref": 0.9146,
+        "scam_flag": 0.8783,
+        "scam_reason": 0.9689
+      },
+      "null_field_hallucination_rate": 0.0285,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0217,
+      "full_row_by_language": {
+        "en": 0.8133,
+        "hi": 0.8067,
+        "hi-Latn": 0.7067,
+        "ta": 0.7067
+      },
+      "full_row_by_type": {
+        "other": 0.2436,
+        "otp": 0.1316,
+        "promotion": 0.9846,
+        "scam": 0.9689,
+        "transaction": 0.8178
+      },
+      "scam_precision": 0.688,
+      "scam_recall": 1.0
+    },
+    "ft2b_full": {
+      "rows": 600,
+      "full_row_accuracy": 0.8567,
+      "full_row_ci95": [
+        0.8283,
+        0.8833
+      ],
+      "mean_field_accuracy": 0.9698,
+      "field_accuracy": {
+        "type": 0.9033,
+        "direction": 0.9767,
+        "amount": 1.0,
+        "currency": 1.0,
+        "merchant": 0.985,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 1.0,
+        "upi_ref": 0.9933,
+        "scam_flag": 0.9083,
+        "scam_reason": 0.9017
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9033,
+        "direction": 0.9515,
+        "amount": 1.0,
+        "currency": 1.0,
+        "merchant": 0.9658,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 1.0,
+        "upi_ref": 0.9512,
+        "scam_flag": 0.9083,
+        "scam_reason": 0.9752
+      },
+      "null_field_hallucination_rate": 0.0172,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.8667,
+        "hi": 0.9133,
+        "hi-Latn": 0.8333,
+        "ta": 0.8133
+      },
+      "full_row_by_type": {
+        "other": 0.2949,
+        "otp": 0.7895,
+        "promotion": 1.0,
+        "scam": 0.9752,
+        "transaction": 0.9264
+      },
+      "scam_precision": 0.7454,
+      "scam_recall": 1.0
+    },
+    "ft2b_warn": {
+      "rows": 600,
+      "full_row_accuracy": 0.945,
+      "full_row_ci95": [
+        0.925,
+        0.9633
+      ],
+      "mean_field_accuracy": 0.9942,
+      "field_accuracy": {
+        "type": 0.9933,
+        "direction": 0.975,
+        "amount": 1.0,
+        "currency": 1.0,
+        "merchant": 0.9833,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 1.0,
+        "upi_ref": 0.9917,
+        "scam_flag": 1.0,
+        "scam_reason": 0.9933
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9933,
+        "direction": 0.9471,
+        "amount": 1.0,
+        "currency": 1.0,
+        "merchant": 0.962,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 1.0,
+        "upi_ref": 0.939,
+        "scam_flag": 1.0,
+        "scam_reason": 0.9752
+      },
+      "null_field_hallucination_rate": 0.0009,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.98,
+        "hi": 0.98,
+        "hi-Latn": 0.9067,
+        "ta": 0.9133
+      },
+      "full_row_by_type": {
+        "other": 1.0,
+        "otp": 0.7895,
+        "promotion": 1.0,
+        "scam": 0.9752,
+        "transaction": 0.9186
+      },
+      "scam_precision": 1.0,
+      "scam_recall": 1.0
+    },
+    "ft4b_plus2k": {
+      "rows": 600,
+      "full_row_accuracy": 0.8017,
+      "full_row_ci95": [
+        0.7683,
+        0.8333
+      ],
+      "mean_field_accuracy": 0.9518,
+      "field_accuracy": {
+        "type": 0.8633,
+        "direction": 0.95,
+        "amount": 0.9783,
+        "currency": 0.9767,
+        "merchant": 0.9717,
+        "account_last4": 0.995,
+        "balance": 1.0,
+        "date": 0.9767,
+        "upi_ref": 0.995,
+        "scam_flag": 0.8817,
+        "scam_reason": 0.8817
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8633,
+        "direction": 0.8722,
+        "amount": 0.9561,
+        "currency": 0.9561,
+        "merchant": 0.9392,
+        "account_last4": 0.9891,
+        "balance": 1.0,
+        "date": 0.9502,
+        "upi_ref": 1.0,
+        "scam_flag": 0.8817,
+        "scam_reason": 0.9565
+      },
+      "null_field_hallucination_rate": 0.0205,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0183,
+      "full_row_by_language": {
+        "en": 0.8667,
+        "hi": 0.8267,
+        "hi-Latn": 0.7067,
+        "ta": 0.8067
+      },
+      "full_row_by_type": {
+        "other": 0.2308,
+        "otp": 0.6053,
+        "promotion": 1.0,
+        "scam": 0.9565,
+        "transaction": 0.8566
+      },
+      "scam_precision": 0.7064,
+      "scam_recall": 0.9565
+    },
+    "ft4b_full": {
+      "rows": 600,
+      "full_row_accuracy": 0.9767,
+      "full_row_ci95": [
+        0.9633,
+        0.9883
+      ],
+      "mean_field_accuracy": 0.9955,
+      "field_accuracy": {
+        "type": 0.995,
+        "direction": 0.9833,
+        "amount": 0.995,
+        "currency": 0.995,
+        "merchant": 0.9867,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.995,
+        "upi_ref": 1.0,
+        "scam_flag": 1.0,
+        "scam_reason": 1.0
+      },
+      "field_accuracy_when_present": {
+        "type": 0.995,
+        "direction": 0.9559,
+        "amount": 0.9899,
+        "currency": 0.9906,
+        "merchant": 0.9696,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9893,
+        "upi_ref": 1.0,
+        "scam_flag": 1.0,
+        "scam_reason": 1.0
+      },
+      "null_field_hallucination_rate": 0.0,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 1.0,
+        "hi": 1.0,
+        "hi-Latn": 0.94,
+        "ta": 0.9667
+      },
+      "full_row_by_type": {
+        "other": 1.0,
+        "otp": 0.9211,
+        "promotion": 1.0,
+        "scam": 1.0,
+        "transaction": 0.9574
+      },
+      "scam_precision": 1.0,
+      "scam_recall": 1.0
+    },
+    "ft4b_warn": {
+      "rows": 600,
+      "full_row_accuracy": 0.9733,
+      "full_row_ci95": [
+        0.96,
+        0.985
+      ],
+      "mean_field_accuracy": 0.9967,
+      "field_accuracy": {
+        "type": 0.9983,
+        "direction": 0.98,
+        "amount": 0.9983,
+        "currency": 0.9983,
+        "merchant": 0.9917,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9983,
+        "upi_ref": 1.0,
+        "scam_flag": 1.0,
+        "scam_reason": 0.9983
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9983,
+        "direction": 0.9471,
+        "amount": 0.9966,
+        "currency": 0.9969,
+        "merchant": 0.981,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9964,
+        "upi_ref": 1.0,
+        "scam_flag": 1.0,
+        "scam_reason": 0.9938
+      },
+      "null_field_hallucination_rate": 0.0,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 1.0,
+        "hi": 1.0,
+        "hi-Latn": 0.9467,
+        "ta": 0.9467
+      },
+      "full_row_by_type": {
+        "other": 1.0,
+        "otp": 0.9211,
+        "promotion": 1.0,
+        "scam": 0.9938,
+        "transaction": 0.9535
+      },
+      "scam_precision": 1.0,
+      "scam_recall": 1.0
+    },
+    "vs_base2b_fewshot": {
+      "base_fewshot": {
+        "first_only_correct": 107,
+        "second_only_correct": 66,
+        "both_correct": 35,
+        "mcnemar_exact_p": 0.0022621705763248906
+      },
+      "base4b_fewshot": {
+        "first_only_correct": 39,
+        "second_only_correct": 245,
+        "both_correct": 103,
+        "mcnemar_exact_p": 1.1607282344504976e-37
+      },
+      "finetuned": {
+        "first_only_correct": 32,
+        "second_only_correct": 298,
+        "both_correct": 110,
+        "mcnemar_exact_p": 3.2193915152871246e-55
+      },
+      "ft08_plus2k": {
+        "first_only_correct": 6,
+        "second_only_correct": 356,
+        "both_correct": 136,
+        "mcnemar_exact_p": 6.491466410455182e-97
+      },
+      "ft08_full": {
+        "first_only_correct": 4,
+        "second_only_correct": 353,
+        "both_correct": 138,
+        "mcnemar_exact_p": 4.585441227674378e-99
+      },
+      "ft2b_templates": {
+        "first_only_correct": 22,
+        "second_only_correct": 316,
+        "both_correct": 120,
+        "mcnemar_exact_p": 7.346853458756432e-68
+      },
+      "ft2b_plus2k": {
+        "first_only_correct": 17,
+        "second_only_correct": 330,
+        "both_correct": 125,
+        "mcnemar_exact_p": 2.1281253854943587e-76
+      },
+      "ft2b_full": {
+        "first_only_correct": 1,
+        "second_only_correct": 373,
+        "both_correct": 141,
+        "mcnemar_exact_p": 1.9491393310584186e-110
+      },
+      "ft2b_warn": {
+        "first_only_correct": 1,
+        "second_only_correct": 426,
+        "both_correct": 141,
+        "mcnemar_exact_p": 2.4698217802576843e-126
+      },
+      "ft4b_plus2k": {
+        "first_only_correct": 4,
+        "second_only_correct": 343,
+        "both_correct": 138,
+        "mcnemar_exact_p": 4.1904226481737735e-96
+      },
+      "ft4b_full": {
+        "first_only_correct": 0,
+        "second_only_correct": 444,
+        "both_correct": 142,
+        "mcnemar_exact_p": 4.4026272858551673e-134
+      },
+      "ft4b_warn": {
+        "first_only_correct": 0,
+        "second_only_correct": 442,
+        "both_correct": 142,
+        "mcnemar_exact_p": 1.761050914342067e-133
+      }
+    }
+  },
+  "hard_test": {
+    "base2b_fewshot": {
+      "rows": 152,
+      "full_row_accuracy": 0.2237,
+      "full_row_ci95": [
+        0.1645,
+        0.2895
+      ],
+      "mean_field_accuracy": 0.8236,
+      "field_accuracy": {
+        "type": 0.6316,
+        "direction": 0.7895,
+        "amount": 0.7895,
+        "currency": 0.8158,
+        "merchant": 0.6842,
+        "account_last4": 0.8947,
+        "balance": 0.9211,
+        "date": 0.8947,
+        "upi_ref": 0.9671,
+        "scam_flag": 0.8553,
+        "scam_reason": 0.8158
+      },
+      "field_accuracy_when_present": {
+        "type": 0.6316,
+        "direction": 0.5758,
+        "amount": 0.6341,
+        "currency": 0.7093,
+        "merchant": 0.5873,
+        "account_last4": 0.8205,
+        "balance": 1.0,
+        "date": 0.8983,
+        "upi_ref": 0.9583,
+        "scam_flag": 0.8553,
+        "scam_reason": 0.2222
+      },
+      "null_field_hallucination_rate": 0.0771,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0987,
+      "full_row_by_language": {
+        "en": 0.2895,
+        "hi": 0.1053,
+        "hi-Latn": 0.3421,
+        "ta": 0.1579
+      },
+      "full_row_by_type": {
+        "other": 0.2174,
+        "otp": 0.6667,
+        "promotion": 0.3333,
+        "scam": 0.1481,
+        "transaction": 0.1667
+      },
+      "scam_precision": 0.6316,
+      "scam_recall": 0.4444
+    },
+    "base_fewshot": {
+      "rows": 152,
+      "full_row_accuracy": 0.1184,
+      "full_row_ci95": [
+        0.0724,
+        0.1711
+      ],
+      "mean_field_accuracy": 0.7943,
+      "field_accuracy": {
+        "type": 0.7566,
+        "direction": 0.7566,
+        "amount": 0.6908,
+        "currency": 0.7829,
+        "merchant": 0.5,
+        "account_last4": 0.9474,
+        "balance": 0.8487,
+        "date": 0.875,
+        "upi_ref": 0.9342,
+        "scam_flag": 0.8487,
+        "scam_reason": 0.7961
+      },
+      "field_accuracy_when_present": {
+        "type": 0.7566,
+        "direction": 0.7121,
+        "amount": 0.8902,
+        "currency": 0.9535,
+        "merchant": 0.5873,
+        "account_last4": 0.9744,
+        "balance": 0.8519,
+        "date": 0.9322,
+        "upi_ref": 0.9583,
+        "scam_flag": 0.8487,
+        "scam_reason": 0.2593
+      },
+      "null_field_hallucination_rate": 0.2278,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0395,
+      "full_row_by_language": {
+        "en": 0.2105,
+        "hi": 0.0263,
+        "hi-Latn": 0.2368,
+        "ta": 0.0
+      },
+      "full_row_by_type": {
+        "other": 0.1304,
+        "otp": 0.0833,
+        "promotion": 0.1667,
+        "scam": 0.0741,
+        "transaction": 0.1282
+      },
+      "scam_precision": 0.5769,
+      "scam_recall": 0.5556
+    },
+    "base4b_fewshot": {
+      "rows": 152,
+      "full_row_accuracy": 0.4539,
+      "full_row_ci95": [
+        0.375,
+        0.5329
+      ],
+      "mean_field_accuracy": 0.9121,
+      "field_accuracy": {
+        "type": 0.8618,
+        "direction": 0.8882,
+        "amount": 0.9211,
+        "currency": 0.8618,
+        "merchant": 0.7697,
+        "account_last4": 1.0,
+        "balance": 0.9868,
+        "date": 0.9474,
+        "upi_ref": 0.9934,
+        "scam_flag": 0.9145,
+        "scam_reason": 0.8882
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8618,
+        "direction": 0.7576,
+        "amount": 0.9634,
+        "currency": 1.0,
+        "merchant": 0.873,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9831,
+        "upi_ref": 0.9583,
+        "scam_flag": 0.9145,
+        "scam_reason": 0.7037
+      },
+      "null_field_hallucination_rate": 0.0888,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0066,
+      "full_row_by_language": {
+        "en": 0.5526,
+        "hi": 0.3947,
+        "hi-Latn": 0.4474,
+        "ta": 0.4211
+      },
+      "full_row_by_type": {
+        "other": 0.087,
+        "otp": 0.4167,
+        "promotion": 0.4167,
+        "scam": 0.6296,
+        "transaction": 0.5128
+      },
+      "scam_precision": 0.7188,
+      "scam_recall": 0.8519
+    },
+    "finetuned": {
+      "rows": 152,
+      "full_row_accuracy": 0.6974,
+      "full_row_ci95": [
+        0.6316,
+        0.7697
+      ],
+      "mean_field_accuracy": 0.9276,
+      "field_accuracy": {
+        "type": 0.8487,
+        "direction": 0.8816,
+        "amount": 0.9342,
+        "currency": 0.9342,
+        "merchant": 0.8816,
+        "account_last4": 0.9934,
+        "balance": 0.9934,
+        "date": 0.9737,
+        "upi_ref": 0.9803,
+        "scam_flag": 0.9079,
+        "scam_reason": 0.875
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8487,
+        "direction": 0.8485,
+        "amount": 0.9268,
+        "currency": 0.9302,
+        "merchant": 0.8413,
+        "account_last4": 0.9872,
+        "balance": 0.963,
+        "date": 0.9661,
+        "upi_ref": 0.9583,
+        "scam_flag": 0.9079,
+        "scam_reason": 0.8148
+      },
+      "null_field_hallucination_rate": 0.0491,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0329,
+      "full_row_by_language": {
+        "en": 0.8684,
+        "hi": 0.6842,
+        "hi-Latn": 0.5789,
+        "ta": 0.6579
+      },
+      "full_row_by_type": {
+        "other": 0.4348,
+        "otp": 0.8333,
+        "promotion": 0.8333,
+        "scam": 0.8148,
+        "transaction": 0.6923
+      },
+      "scam_precision": 0.6585,
+      "scam_recall": 1.0
+    },
+    "ft08_plus2k": {
+      "rows": 152,
+      "full_row_accuracy": 0.8092,
+      "full_row_ci95": [
+        0.7434,
+        0.8684
+      ],
+      "mean_field_accuracy": 0.9641,
+      "field_accuracy": {
+        "type": 0.9276,
+        "direction": 0.9868,
+        "amount": 0.9803,
+        "currency": 0.9803,
+        "merchant": 0.9013,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9737,
+        "upi_ref": 0.9868,
+        "scam_flag": 0.9474,
+        "scam_reason": 0.9211
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9276,
+        "direction": 0.9697,
+        "amount": 0.9634,
+        "currency": 0.9651,
+        "merchant": 0.7937,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9661,
+        "upi_ref": 0.9583,
+        "scam_flag": 0.9474,
+        "scam_reason": 0.8519
+      },
+      "null_field_hallucination_rate": 0.0152,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.8684,
+        "hi": 0.7895,
+        "hi-Latn": 0.8421,
+        "ta": 0.7368
+      },
+      "full_row_by_type": {
+        "other": 0.6957,
+        "otp": 0.9167,
+        "promotion": 1.0,
+        "scam": 0.8519,
+        "transaction": 0.7821
+      },
+      "scam_precision": 0.7714,
+      "scam_recall": 1.0
+    },
+    "ft08_full": {
+      "rows": 152,
+      "full_row_accuracy": 0.7961,
+      "full_row_ci95": [
+        0.7303,
+        0.8553
+      ],
+      "mean_field_accuracy": 0.9737,
+      "field_accuracy": {
+        "type": 0.9474,
+        "direction": 0.9803,
+        "amount": 1.0,
+        "currency": 1.0,
+        "merchant": 0.8947,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9868,
+        "upi_ref": 1.0,
+        "scam_flag": 0.9605,
+        "scam_reason": 0.9408
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9474,
+        "direction": 0.9545,
+        "amount": 1.0,
+        "currency": 1.0,
+        "merchant": 0.746,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.9605,
+        "scam_reason": 0.8889
+      },
+      "null_field_hallucination_rate": 0.0093,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0132,
+      "full_row_by_language": {
+        "en": 0.7895,
+        "hi": 0.8158,
+        "hi-Latn": 0.8684,
+        "ta": 0.7105
+      },
+      "full_row_by_type": {
+        "other": 0.7391,
+        "otp": 0.75,
+        "promotion": 1.0,
+        "scam": 0.8889,
+        "transaction": 0.7564
+      },
+      "scam_precision": 0.8182,
+      "scam_recall": 1.0
+    },
+    "ft2b_templates": {
+      "rows": 152,
+      "full_row_accuracy": 0.7039,
+      "full_row_ci95": [
+        0.625,
+        0.7697
+      ],
+      "mean_field_accuracy": 0.9396,
+      "field_accuracy": {
+        "type": 0.8618,
+        "direction": 0.9276,
+        "amount": 0.9539,
+        "currency": 0.9408,
+        "merchant": 0.9211,
+        "account_last4": 0.9934,
+        "balance": 1.0,
+        "date": 0.9671,
+        "upi_ref": 0.9737,
+        "scam_flag": 0.9079,
+        "scam_reason": 0.8882
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8618,
+        "direction": 0.8333,
+        "amount": 0.9146,
+        "currency": 0.8953,
+        "merchant": 0.8571,
+        "account_last4": 0.9872,
+        "balance": 1.0,
+        "date": 0.9661,
+        "upi_ref": 0.9167,
+        "scam_flag": 0.9079,
+        "scam_reason": 0.8148
+      },
+      "null_field_hallucination_rate": 0.0234,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0132,
+      "full_row_by_language": {
+        "en": 0.7368,
+        "hi": 0.7632,
+        "hi-Latn": 0.7632,
+        "ta": 0.5526
+      },
+      "full_row_by_type": {
+        "other": 0.6522,
+        "otp": 0.6667,
+        "promotion": 0.75,
+        "scam": 0.8148,
+        "transaction": 0.6795
+      },
+      "scam_precision": 0.6757,
+      "scam_recall": 0.9259
+    },
+    "ft2b_plus2k": {
+      "rows": 152,
+      "full_row_accuracy": 0.7171,
+      "full_row_ci95": [
+        0.6447,
+        0.7829
+      ],
+      "mean_field_accuracy": 0.9468,
+      "field_accuracy": {
+        "type": 0.8882,
+        "direction": 0.9408,
+        "amount": 0.9671,
+        "currency": 0.9539,
+        "merchant": 0.9145,
+        "account_last4": 0.9934,
+        "balance": 1.0,
+        "date": 0.9539,
+        "upi_ref": 0.9737,
+        "scam_flag": 0.9211,
+        "scam_reason": 0.9079
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8882,
+        "direction": 0.8636,
+        "amount": 0.939,
+        "currency": 0.9186,
+        "merchant": 0.8571,
+        "account_last4": 0.9872,
+        "balance": 1.0,
+        "date": 0.9492,
+        "upi_ref": 0.9167,
+        "scam_flag": 0.9211,
+        "scam_reason": 0.8519
+      },
+      "null_field_hallucination_rate": 0.0234,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0132,
+      "full_row_by_language": {
+        "en": 0.7895,
+        "hi": 0.7895,
+        "hi-Latn": 0.7368,
+        "ta": 0.5526
+      },
+      "full_row_by_type": {
+        "other": 0.6522,
+        "otp": 0.75,
+        "promotion": 0.8333,
+        "scam": 0.8519,
+        "transaction": 0.6667
+      },
+      "scam_precision": 0.7143,
+      "scam_recall": 0.9259
+    },
+    "ft2b_full": {
+      "rows": 152,
+      "full_row_accuracy": 0.8487,
+      "full_row_ci95": [
+        0.7895,
+        0.9013
+      ],
+      "mean_field_accuracy": 0.9725,
+      "field_accuracy": {
+        "type": 0.9474,
+        "direction": 0.9934,
+        "amount": 0.9737,
+        "currency": 0.9737,
+        "merchant": 0.9276,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9605,
+        "upi_ref": 0.9868,
+        "scam_flag": 0.9737,
+        "scam_reason": 0.9605
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9474,
+        "direction": 0.9848,
+        "amount": 0.9756,
+        "currency": 0.9767,
+        "merchant": 0.8889,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9492,
+        "upi_ref": 1.0,
+        "scam_flag": 0.9737,
+        "scam_reason": 0.9259
+      },
+      "null_field_hallucination_rate": 0.0199,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.8158,
+        "hi": 0.8684,
+        "hi-Latn": 0.8947,
+        "ta": 0.8158
+      },
+      "full_row_by_type": {
+        "other": 0.7391,
+        "otp": 0.9167,
+        "promotion": 1.0,
+        "scam": 0.9259,
+        "transaction": 0.8205
+      },
+      "scam_precision": 0.871,
+      "scam_recall": 1.0
+    },
+    "ft2b_warn": {
+      "rows": 152,
+      "full_row_accuracy": 0.8553,
+      "full_row_ci95": [
+        0.7961,
+        0.9079
+      ],
+      "mean_field_accuracy": 0.9761,
+      "field_accuracy": {
+        "type": 0.9605,
+        "direction": 0.9934,
+        "amount": 0.9737,
+        "currency": 0.9737,
+        "merchant": 0.9145,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9671,
+        "upi_ref": 0.9868,
+        "scam_flag": 0.9868,
+        "scam_reason": 0.9803
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9605,
+        "direction": 0.9848,
+        "amount": 0.9756,
+        "currency": 0.9767,
+        "merchant": 0.8571,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9661,
+        "upi_ref": 1.0,
+        "scam_flag": 0.9868,
+        "scam_reason": 0.963
+      },
+      "null_field_hallucination_rate": 0.0175,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.8421,
+        "hi": 0.8947,
+        "hi-Latn": 0.8684,
+        "ta": 0.8158
+      },
+      "full_row_by_type": {
+        "other": 0.8261,
+        "otp": 0.9167,
+        "promotion": 1.0,
+        "scam": 0.963,
+        "transaction": 0.7949
+      },
+      "scam_precision": 0.931,
+      "scam_recall": 1.0
+    },
+    "ft4b_plus2k": {
+      "rows": 152,
+      "full_row_accuracy": 0.7105,
+      "full_row_ci95": [
+        0.6382,
+        0.7829
+      ],
+      "mean_field_accuracy": 0.9312,
+      "field_accuracy": {
+        "type": 0.8487,
+        "direction": 0.875,
+        "amount": 0.9079,
+        "currency": 0.9211,
+        "merchant": 0.9605,
+        "account_last4": 0.9868,
+        "balance": 1.0,
+        "date": 0.8882,
+        "upi_ref": 0.9868,
+        "scam_flag": 0.9474,
+        "scam_reason": 0.9211
+      },
+      "field_accuracy_when_present": {
+        "type": 0.8487,
+        "direction": 0.7121,
+        "amount": 0.8415,
+        "currency": 0.8721,
+        "merchant": 0.9206,
+        "account_last4": 0.9744,
+        "balance": 1.0,
+        "date": 0.7627,
+        "upi_ref": 1.0,
+        "scam_flag": 0.9474,
+        "scam_reason": 0.8519
+      },
+      "null_field_hallucination_rate": 0.0187,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0132,
+      "full_row_by_language": {
+        "en": 0.6842,
+        "hi": 0.7105,
+        "hi-Latn": 0.7368,
+        "ta": 0.7105
+      },
+      "full_row_by_type": {
+        "other": 0.5652,
+        "otp": 0.8333,
+        "promotion": 0.8333,
+        "scam": 0.8519,
+        "transaction": 0.6667
+      },
+      "scam_precision": 0.7714,
+      "scam_recall": 1.0
+    },
+    "ft4b_full": {
+      "rows": 152,
+      "full_row_accuracy": 0.8816,
+      "full_row_ci95": [
+        0.8289,
+        0.9342
+      ],
+      "mean_field_accuracy": 0.9731,
+      "field_accuracy": {
+        "type": 0.9342,
+        "direction": 0.9605,
+        "amount": 0.9605,
+        "currency": 0.9737,
+        "merchant": 0.9737,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9671,
+        "upi_ref": 0.9803,
+        "scam_flag": 0.9803,
+        "scam_reason": 0.9737
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9342,
+        "direction": 0.9091,
+        "amount": 0.939,
+        "currency": 0.9651,
+        "merchant": 0.9683,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9661,
+        "upi_ref": 0.9583,
+        "scam_flag": 0.9803,
+        "scam_reason": 0.963
+      },
+      "null_field_hallucination_rate": 0.014,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.7895,
+        "hi": 0.8684,
+        "hi-Latn": 0.9211,
+        "ta": 0.9474
+      },
+      "full_row_by_type": {
+        "other": 0.8261,
+        "otp": 0.9167,
+        "promotion": 1.0,
+        "scam": 0.963,
+        "transaction": 0.8462
+      },
+      "scam_precision": 0.9,
+      "scam_recall": 1.0
+    },
+    "ft4b_warn": {
+      "rows": 152,
+      "full_row_accuracy": 0.9342,
+      "full_row_ci95": [
+        0.8947,
+        0.9737
+      ],
+      "mean_field_accuracy": 0.9892,
+      "field_accuracy": {
+        "type": 0.9803,
+        "direction": 0.9934,
+        "amount": 0.9868,
+        "currency": 0.9868,
+        "merchant": 0.9868,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 0.9803,
+        "upi_ref": 0.9934,
+        "scam_flag": 0.9934,
+        "scam_reason": 0.9803
+      },
+      "field_accuracy_when_present": {
+        "type": 0.9803,
+        "direction": 0.9848,
+        "amount": 0.9878,
+        "currency": 0.9884,
+        "merchant": 1.0,
+        "account_last4": 1.0,
+        "balance": 1.0,
+        "date": 1.0,
+        "upi_ref": 1.0,
+        "scam_flag": 0.9934,
+        "scam_reason": 0.9259
+      },
+      "null_field_hallucination_rate": 0.0105,
+      "invalid_json_rate": 0.0,
+      "schema_violation_rate": 0.0,
+      "full_row_by_language": {
+        "en": 0.8684,
+        "hi": 0.9474,
+        "hi-Latn": 0.9737,
+        "ta": 0.9474
+      },
+      "full_row_by_type": {
+        "other": 0.913,
+        "otp": 1.0,
+        "promotion": 1.0,
+        "scam": 0.9259,
+        "transaction": 0.9231
+      },
+      "scam_precision": 0.9643,
+      "scam_recall": 1.0
+    },
+    "vs_base2b_fewshot": {
+      "base_fewshot": {
+        "first_only_correct": 24,
+        "second_only_correct": 8,
+        "both_correct": 10,
+        "mcnemar_exact_p": 0.0070003666914999485
+      },
+      "base4b_fewshot": {
+        "first_only_correct": 13,
+        "second_only_correct": 48,
+        "both_correct": 21,
+        "mcnemar_exact_p": 7.665168380445453e-06
+      },
+      "finetuned": {
+        "first_only_correct": 11,
+        "second_only_correct": 83,
+        "both_correct": 23,
+        "mcnemar_exact_p": 8.004192428935576e-15
+      },
+      "ft08_plus2k": {
+        "first_only_correct": 3,
+        "second_only_correct": 92,
+        "both_correct": 31,
+        "mcnemar_exact_p": 7.21844331423228e-24
+      },
+      "ft08_full": {
+        "first_only_correct": 3,
+        "second_only_correct": 90,
+        "both_correct": 31,
+        "mcnemar_exact_p": 2.7088953370761237e-23
+      },
+      "ft2b_templates": {
+        "first_only_correct": 5,
+        "second_only_correct": 78,
+        "both_correct": 29,
+        "mcnemar_exact_p": 6.403904916571207e-18
+      },
+      "ft2b_plus2k": {
+        "first_only_correct": 5,
+        "second_only_correct": 80,
+        "both_correct": 29,
+        "mcnemar_exact_p": 1.8057729139211306e-18
+      },
+      "ft2b_full": {
+        "first_only_correct": 1,
+        "second_only_correct": 96,
+        "both_correct": 33,
+        "mcnemar_exact_p": 1.2369338993865465e-27
+      },
+      "ft2b_warn": {
+        "first_only_correct": 1,
+        "second_only_correct": 97,
+        "both_correct": 33,
+        "mcnemar_exact_p": 6.2477783693504135e-28
+      },
+      "ft4b_plus2k": {
+        "first_only_correct": 8,
+        "second_only_correct": 82,
+        "both_correct": 26,
+        "mcnemar_exact_p": 1.3838495394081657e-16
+      },
+      "ft4b_full": {
+        "first_only_correct": 1,
+        "second_only_correct": 101,
+        "both_correct": 33,
+        "mcnemar_exact_p": 4.062633661888211e-29
+      },
+      "ft4b_warn": {
+        "first_only_correct": 0,
+        "second_only_correct": 108,
+        "both_correct": 34,
+        "mcnemar_exact_p": 6.162975822039155e-33
+      }
+    }
+  }
+}

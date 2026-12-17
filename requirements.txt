@@ -1,0 +1,13 @@
+torch
+transformers>=5.2
+peft
+accelerate
+statsmodels
+matplotlib
+gradio
+huggingface_hub
+kaggle
+adaption>=0.21
+pytest
+bitsandbytes
+zstandard
